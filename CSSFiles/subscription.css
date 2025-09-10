@@ -1,0 +1,312 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+body{
+    background: radial-gradient(black,gray);
+}
+/* Scroll Bar */
+::-webkit-scrollbar{
+    width: 12px;
+}
+::-webkit-scrollbar-thumb
+{
+    background: gray;
+    border-radius: 6px;
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 7px 100px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    transition: 0.5s;
+    z-index: 1000;
+}
+
+header{
+    background: radial-gradient(gray, black);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+header .nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header ul li{
+    list-style: none;
+    margin: 10px;
+}
+header ul li a{
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+header ul li a:hover{
+    background: #ffffff;
+    color: #000000;
+    box-shadow: 0 0 10px #ffffff;
+}
+
+/* contact */
+.contact{
+    padding: 20px 100px;
+    width: 100%;
+    min-height: 50vh;
+    margin-top: 115;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact img{
+    height: 100%;
+    width: 50%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.contact .form{
+    width: 50%;
+    margin: 30px;
+}
+.contact .form h1{
+    color: #fff;
+}
+.contact .form .inputBx{
+    margin: 10px 0;
+}
+.contact .form .inputBx p{
+    color: #fff;
+}
+.contact .form .inputBx input,
+.contact .form .inputBx textarea{
+    border: none;
+    outline: none;
+    padding: 10px;
+    width: 100%;
+    color: #000000;
+    background: #ffffff;
+    min-height: 15px;
+    font-size: 1.1em;
+}
+.contact .form .inputBx textarea{
+    height: 150px;
+}
+.contact .form .inputBx button[type="submit"]{
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 15px 0;
+    outline: none;
+    background: #000000;
+    border: 1px solid #000000;
+    text-decoration: none;
+    font-weight: 700;
+    width: 150px;
+    border-radius: 5px;
+    color: #fff;
+    letter-spacing: 1px;
+}
+.contact .form .inputBx button[type="submit"]:hover{
+    background: #ffffff;
+    border: none;
+    color: #000000;
+    box-shadow: 0 0 10px #000000;
+}
+
+/* CSS for Gender Selection Form */
+.gender-details .gender-title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.category {
+    display: flex;
+    width: 80%;
+    margin: 15px 10px; /* Adjust margin as needed */
+    justify-content: space-between;
+    color: #ffffff;
+}
+
+.category label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.category label .gender {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 5px solid transparent;
+    margin-right: 10px; /* Adjust margin as needed */
+    transition: all 0.3s ease;
+}
+
+.category input[type="radio"] {
+    display: none; /* Hide the actual radio buttons */
+}
+
+input[type="radio"]:checked + .gender {
+    background: #5984b6;
+    border-color: #ffffff;
+}
+
+
+
+
+
+form input[type="radio"] {
+    display: none;
+}
+
+/* CSS for Terms and Conditions Checkbox */
+.terms label {
+    font-size: 14px;
+    color: #ffffff; /* Change this color as desired */
+}
+
+
+
+/* footer */
+footer{
+    padding: 100px 100px;
+}
+footer .info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer .info .logo{
+    position: relative;
+    color: #fff;
+    text-decoration: none;
+    font-size: 2em;
+    font-weight: 700;
+}
+footer .info p{
+    color: #dbd9d9;
+}
+footer .info ul{
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer .info ul li{
+    list-style: none;
+    height: 50px;
+    width: 50px;
+    margin: 5px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ffffff;
+}
+footer .info ul li:hover{
+    background: #ffffff;
+    border: none;
+    box-shadow: 0 0 10px #707070;
+}
+footer .info ul li a i{
+    font-size: 1.5em;
+    color: #fff;
+}
+footer .info ul li:hover a i{
+    color: #050e2d;
+}
+
+/* Responsive Design */
+
+@media (max-width: 991px)
+{
+    header
+    {
+        padding: 15px 40px;
+    }
+    header .nav{
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: #1b2141;
+        display: none;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        z-index: 1000;
+    }
+    header .nav.active{
+        display: flex;
+    }
+    header .nav li{
+        margin: 20px 0;
+    }
+    header .nav li a{
+        font-size: 24px;
+        margin: 10px 0;
+    }
+    .toggleMenu{
+        position: relative;
+        width: 30px;
+        height: 30px;
+        background: url(menu.png);
+        background-position: center;
+        background-size: 30px;
+        background-repeat: no-repeat;
+        cursor: pointer;
+        z-index: 1001;
+    }
+    .toggleMenu.active{
+        background: url(close.png);
+        background-position: center;
+        background-size: 30px;
+        background-repeat: no-repeat;
+    }
+    .banner .bg img {
+        position: absolute;
+    }
+    .banner .bg .content {
+        width: 100%;
+        height: 100%;
+        background: rgb(27 33 65 / 50%);
+        padding: 20px;
+        z-index: 1;
+        border-radius: 10px;
+    }
+    .about{
+        flex-direction: column;
+    }
+    .about .contentBx {
+        width: 100%;
+    }
+    .contact{
+        flex-direction: column;
+    }
+    .contact img {
+        height: 100%;
+        width: 100%;
+    }
+    .contact .form {
+        width: 100%;
+        margin: 30px;
+        padding: 10px;
+    }
+    .contact .form h1{
+        text-align: center;
+    }
+    footer .info {
+        flex-direction: column;
+    }
+}

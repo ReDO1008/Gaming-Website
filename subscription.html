@@ -1,0 +1,95 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Gaming Website</title>
+        <link rel="stylesheet" href="CSSFiles/subscription.css">
+        <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+    </head>
+    <body>
+        <header>
+            <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="esport.html">E-Sport</a></li>
+                <li><a href="subscription.html">Subscription</a></li>
+            </ul>
+        </header>
+
+
+        <!-- Contact -->
+
+        <div class="contact animeX" id="contact">
+            <div class="form">
+                <h1>Contact Us</h1>
+                <form id="contactForm">
+                    <div class="inputBx">
+                        <p>Enter Name</p>
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="inputBx">
+                        <p>Enter Email</p>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="inputBx">
+                        <p>Date of Birth</p>
+                        <input type="text" id="dob" placeholder="D/M/Y" required>
+                    </div>
+                    <div class="inputBx">
+                        <p>Enter Password</p>
+                        <input type="password" id="password" placeholder="Password" required>
+                    </div>
+                    <div class="inputBx">
+                        <p>Confirm Password</p>
+                        <input type="password" id="confirm_password" placeholder="Confirm Password" required>
+                    </div>
+                    <div class="gender-details">
+                        <span class="gender-title">Gender</span>
+                        <div class="category">
+                            <label for="dot-1">
+                                <input type="radio" id="dot-1" name="gender" value="male" required>
+                                <span class="gender"></span> <!-- Empty span for the dot -->
+                                Male
+                            </label>
+                            <label for="dot-2">
+                                <input type="radio" id="dot-2" name="gender" value="female" required>
+                                <span class="gender"></span> <!-- Empty span for the dot -->
+                                Female
+                            </label>
+                            <label for="dot-3">
+                                <input type="radio" id="dot-3" name="gender" value="prefer_not_to_say" required>
+                                <span class="gender"></span> <!-- Empty span for the dot -->
+                                Prefer not to say
+                            </label>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="terms">
+                        <input type="checkbox" id="termsCheck" required>
+                        <label for="termsCheck">I agree to the terms and conditions</label>
+                    </div>
+                    <div class="inputBx">
+                        <button type="submit" name="Submit" id="submitBtn">Register</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <script src="JSFiles/subscription.js"></script>
+
+        <!-- Footer -->
+        <footer>
+            <div class="info">
+                <a href="#" class="logo">Gameloft</a>
+                <p><i class='bx bx-copyright' ></i> 2024 All Rights Reserved</p>
+                <ul>
+                    <li><a href="#"><i class='bx bxl-facebook' ></i></a></li>
+                    <li><a href="#"><i class='bx bxl-instagram' ></i></a></li>
+                    <li><a href="#"><i class='bx bxl-twitter' ></i></a></li>
+                    <li><a href="#"><i class='bx bxl-youtube' ></i></a></li>
+                </ul>
+            </div>
+        </footer>
+    </body>
+</html>
